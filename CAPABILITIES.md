@@ -15,8 +15,16 @@ Onde cada capacidade já existe de verdade, onde é só desenho e o que forma o 
 | Leitura multi-modelo com divergência como dado | Conjectures, Coevolution Lab | Leituras independentes publicadas com correções de verificador | Roda em rajada |
 | Corpus de domínio com fontes, dados e proveniência | Metalúrgica, Fitofarma, Biotecnológica | Descrições públicas dos domínios; corpus detalhado privado | Roda por domínio |
 | Sensoriamento e embeddings de território | TerraDynamics, GhostWorks | Atlas público de trajetórias; resultados em tradução | Roda |
-| Contrato único de investigação entre domínios | Esta camada-mãe | `tools/investigacao.py` + exemplos em dois domínios | Primeira integração |
-| Núcleo compartilhado executando em dois domínios com o mesmo contrato | Conjectures + segundo domínio | A demonstrar na primeira integração | Desenho executável |
+| Contrato único de investigação entre domínios | Esta camada-mãe | `tools/investigacao.py` rodado em conjecturas, metalurgia, território e dados públicos | Roda em quatro domínios |
+| Base de dados públicos reconciliada com proveniência | Descoberta Pública | 494.446 inexigibilidades, 27 UFs, manifests com hash | Roda |
+| Dinheiro territorializado em escala municipal | Dinheiro e Território | R$ 112,13 bi, 5.380 municípios, DOI público | Roda |
+| Sensor territorial citável | TTI, GhostWorks Atlas | Índice nacional, raster, 887 trajetórias, preprint | Roda |
+| Produto detectar, investigar, priorizar | Planet Signal | 349 territórios, consulta viva com fallback, limites declarados | Roda |
+| Fronteira epistêmica e resultado negativo | Organoid Intelligence, Conjectures | Achados com limite e alegação proibida nomeada | Roda |
+| Atribuição e triangulação multi-modelo | CMAF, CMOTP | Definição operacional e protocolo de replicação públicos | Roda, gate a automatizar |
+| Resolução de entidade com tipo de prova | Frente dados públicos (privada) | Resultado público via radares e exploradores | Roda, motor privado |
+| Validação com holdout e refutação registrada | Frente território (privada) | Método público aqui, resultado coautorado privado | Roda, padrão a herdar |
+| Catálogo completo do ecossistema | Esta camada-mãe | ECOSYSTEM.md + catalogo-publico.json, 64 repos varridos | Roda |
 
 ## Primeiro núcleo compartilhável
 

@@ -1,0 +1,305 @@
+{
+  "gerado_em": "2026-12-25",
+  "fonte": "GitHub viniburilux, varredura completa",
+  "total_repositorios": 64,
+  "publicos": 37,
+  "privados_agrupados_sem_nomes": 27,
+  "repositorios_publicos": [
+    {
+      "nome": "agronutri-demo",
+      "url": "https://github.com/viniburilux/agronutri-demo",
+      "descricao": "Repositório pequeno contendo um front-end React (Vite) de demonstração chamado \"agronutri-demo\". Implementação mínima — aplicativo estático que embute um conjunto de dados nutricionais (array FOODS) dentro do código-fonte. É claramente um demo/local prototype sem backend, testes automáticos, CI/CD ou documentação de produto específica.",
+      "linguagem": "JavaScript",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "applied-intelligence",
+      "url": "https://github.com/viniburilux/applied-intelligence",
+      "descricao": "Applied Intelligence — experimental infrastructure for applied engineering and R&D.",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "arc-agi2-five-view-consensus",
+      "url": "https://github.com/viniburilux/arc-agi2-five-view-consensus",
+      "descricao": "Scientific disclosure of five-view selection and early exit for an ARC-AGI-2 Giotto case study. Not the original official artifact.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "cgu-reuso-2026",
+      "url": "https://github.com/viniburilux/cgu-reuso-2026",
+      "descricao": "Discovery e materializacao para o 2o Concurso de Reuso de Dados Abertos da CGU (2026). 4 iniciativas baseadas em PNCP, NASA FIRMS, IBGE e CNES.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "cmotp-replication",
+      "url": "https://github.com/viniburilux/cmotp-replication",
+      "descricao": "Replication materials for the Cross-Model Ontological Triangulation Protocol (CMOTP)",
+      "linguagem": null,
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "conjectures-observatory",
+      "url": "https://github.com/viniburilux/conjectures-observatory",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-12-25",
+      "paginas": true
+    },
+    {
+      "nome": "descoberta-publica",
+      "url": "https://github.com/viniburilux/descoberta-publica",
+      "descricao": "Infraestrutura aberta para descobrir padrões, perguntas e conexões em informação pública. Primeiro ativo: inexigibilidades publicadas no PNCP — recorte 2025 e 2026 parcial.",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-12-18",
+      "paginas": true
+    },
+    {
+      "nome": "dinheiro-e-territorio",
+      "url": "https://github.com/viniburilux/dinheiro-e-territorio",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "explorador-dados-bahia",
+      "url": "https://github.com/viniburilux/explorador-dados-bahia",
+      "descricao": "Explorador de Dados de Contratações — Bahia 2025",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "fractal-seed-001-cmaf",
+      "url": "https://github.com/viniburilux/fractal-seed-001-cmaf",
+      "descricao": "Fractal Seed #001: Cross-Model Attribution Failure (CMAF) — Operational Definition v0.1",
+      "linguagem": null,
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "gastos-eventos-ba",
+      "url": "https://github.com/viniburilux/gastos-eventos-ba",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "gastos-reais-ba",
+      "url": "https://github.com/viniburilux/gastos-reais-ba",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "ghostworks",
+      "url": "https://github.com/viniburilux/ghostworks",
+      "descricao": "Repositório público 'ghostworks' contém um projeto de pesquisa/protótipo para detecção e síntese de inteligência territorial baseada em embeddings de satélite (TTI). Inclui: README com arquitetura e casos de estudo, um serializer Python para transformar outputs do pipeline em JSON para agentes Gemma, um prompt de sistema para Gemma, um notebook ...",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "ghostworks-atlas",
+      "url": "https://github.com/viniburilux/ghostworks-atlas",
+      "descricao": "887 satellite embedding trajectories across 6 unrelated land-transformation phenomena.",
+      "linguagem": "Jupyter Notebook",
+      "atualizado_em": "2026-12-01",
+      "paginas": false
+    },
+    {
+      "nome": "human-ai-coevolution-lab",
+      "url": "https://github.com/viniburilux/human-ai-coevolution-lab",
+      "descricao": null,
+      "linguagem": "Python",
+      "atualizado_em": "2026-12-21",
+      "paginas": true
+    },
+    {
+      "nome": "ia-sdk-br-contribution",
+      "url": "https://github.com/viniburilux/ia-sdk-br-contribution",
+      "descricao": "Contribuicao em discussao para o IA SDK BR: investigacao do ecossistema, mapa usar/adaptar/criar, kit de documentacao pt-BR com caso real e primeiros experimentos.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "inteligencia-biotecnologica",
+      "url": "https://github.com/viniburilux/inteligencia-biotecnologica",
+      "descricao": "Conhecimento, investigação e evidência pública sobre biotecnologia.",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "inteligencia-cientifica",
+      "url": "https://github.com/viniburilux/inteligencia-cientifica",
+      "descricao": null,
+      "linguagem": null,
+      "atualizado_em": "2026-12-25",
+      "paginas": false
+    },
+    {
+      "nome": "Lux-Radar",
+      "url": "https://github.com/viniburilux/Lux-Radar",
+      "descricao": "Opportunity intelligence infrastructure: signals, evidence, provenance and actionable opportunities.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-12-24",
+      "paginas": true
+    },
+    {
+      "nome": "LuxVerso",
+      "url": "https://github.com/viniburilux/LuxVerso",
+      "descricao": "Repositório composto majoritariamente por páginas HTML estáticas (site institucional/portfolio/pitch) e uma coleção de documentos texto (.txt) organizados em /docs. Não há código de aplicação backend, scripts de build, testes ou configuração de CI/CD visíveis no dossiê. Estrutura e artefatos sugerem protótipo de presença online e material de apr...",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "luxverso-hermes-bridge",
+      "url": "https://github.com/viniburilux/luxverso-hermes-bridge",
+      "descricao": "Operational bridge between LuxVerso ecosystem and Hermes Agent. Materializes capabilities, playbooks, and integrations.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "LuxVerso-Semantic-Convergence-Study",
+      "url": "https://github.com/viniburilux/LuxVerso-Semantic-Convergence-Study",
+      "descricao": null,
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "Manguezais-Brasil",
+      "url": "https://github.com/viniburilux/Manguezais-Brasil",
+      "descricao": "Repositório muito enxuto que contém uma página HTML estática (manguezais-sp/index.html) com um design visual para monitoramento territorial de manguezais (título: \"Manguezais SP · Monitoramento Territorial 2018–2024\"). Não há código servidor, dados geoespaciais separados, documentação técnica (README), testes, CI/CD ou arquivos de configuração v...",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "monitor-gastos-pncp",
+      "url": "https://github.com/viniburilux/monitor-gastos-pncp",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "organoid-intelligence",
+      "url": "https://github.com/viniburilux/organoid-intelligence",
+      "descricao": "An evidence-driven public research record investigating Organoid Intelligence without confusing evidence with hype.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-12-21",
+      "paginas": true
+    },
+    {
+      "nome": "planet-signal",
+      "url": "https://github.com/viniburilux/planet-signal",
+      "descricao": "Painel público nacional de UCs e TIs sob pressão (Hack Brasil 2026)",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-30",
+      "paginas": true
+    },
+    {
+      "nome": "pncp-kaggle-processado",
+      "url": "https://github.com/viniburilux/pncp-kaggle-processado",
+      "descricao": "PNCP: processamento identificado do snapshot Kaggle de Lucas Rangel S. Souza. Dados por modalidade/ano, hashes, privacidade por padrões e classificação experimental.",
+      "linguagem": null,
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "radan-prototipovisual",
+      "url": "https://github.com/viniburilux/radan-prototipovisual",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "Radar-Contratos-BA",
+      "url": "https://github.com/viniburilux/Radar-Contratos-BA",
+      "descricao": null,
+      "linguagem": "JavaScript",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "rede-artistas-bahia-2025",
+      "url": "https://github.com/viniburilux/rede-artistas-bahia-2025",
+      "descricao": "Visualização da Rede de Contratações Artísticas — Bahia 2025",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "Sistemas-Inteligentes",
+      "url": "https://github.com/viniburilux/Sistemas-Inteligentes",
+      "descricao": "Construímos sistemas inteligentes para investigar, interpretar e agir sobre problemas complexos. Braço público do ecossistema LuxVerso.",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "sites",
+      "url": "https://github.com/viniburilux/sites",
+      "descricao": null,
+      "linguagem": "HTML",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    },
+    {
+      "nome": "TraceFoundry",
+      "url": "https://github.com/viniburilux/TraceFoundry",
+      "descricao": "Investigation infrastructure for complex research: evidence, provenance, relationships, gaps and defensible next actions.",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "TTI_Brazil_2017_2024",
+      "url": "https://github.com/viniburilux/TTI_Brazil_2017_2024",
+      "descricao": "Repositório de pesquisa que implementa e distribui o Territorial Transformation Index (TTI) aplicado ao Brasil (2017–2024). Contém o preprint (PDF/MD), um notebook reproduzível para Google Earth Engine (Colab), um raster nacional (GW_STT_2017_2024.tif), conjuntos agregados (estados, municípios, grids regionais), uma amostra de pixels (N=10.000) ...",
+      "linguagem": "Jupyter Notebook",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "viniburilux",
+      "url": "https://github.com/viniburilux/viniburilux",
+      "descricao": null,
+      "linguagem": "JavaScript",
+      "atualizado_em": "2026-11-25",
+      "paginas": false
+    },
+    {
+      "nome": "viniburilux.github.io",
+      "url": "https://github.com/viniburilux/viniburilux.github.io",
+      "descricao": "Human-Centered Failure Modes in LLM Evaluation — Independent Research by Vinícius Buri Lux",
+      "linguagem": "HTML",
+      "atualizado_em": "2026-12-20",
+      "paginas": true
+    },
+    {
+      "nome": "water-territorial-intelligence",
+      "url": "https://github.com/viniburilux/water-territorial-intelligence",
+      "descricao": "WTI — Water Territorial Intelligence: traceable intelligence for water-relevant territorial change",
+      "linguagem": "Python",
+      "atualizado_em": "2026-11-25",
+      "paginas": true
+    }
+  ]
+}

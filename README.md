@@ -27,6 +27,8 @@ Caso fraco não vai para o laboratório. Verificamos antes da bancada. E o traba
 
 Novos domínios entram sem reconstruir a infraestrutura: o teste arquitetural é incorporar um projeto novo reaproveitando capacidades, não copiando o motor.
 
+A tabela acima é a porta. O mapa inteiro, varredura dos 64 repositórios em 25/12/2026, 37 públicos nomeados com prova e 27 privados agrupados por capacidade sem exposição, está em [ECOSYSTEM.md](ECOSYSTEM.md), com catálogo legível por máquina em [catalogo-publico.json](catalogo-publico.json). Dados públicos e dinheiro, território e sensoriamento, ciência sob auditoria, humano e IA, infraestrutura e portas: o disperso já era um sistema, faltava o mapa.
+
 ## Capacidades compartilhadas
 
 - [Investigação](capabilities/investigation/README.md): decompor afirmação em pergunta menor verificável, rival nomeado, critério prévio.
