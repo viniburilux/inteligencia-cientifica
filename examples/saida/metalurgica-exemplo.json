@@ -1,0 +1,17 @@
+{
+  "afirmacao": "Afirmação de um fornecedor ou da literatura sobre desempenho de um processo metalúrgico, a preencher com o caso real.",
+  "consequencia": "O domínio entra na infraestrutura sem reconstruir método: mesmo contrato, outra matéria.",
+  "criterio_previo": "Definir antes do ensaio qual resultado sustenta, qual derruba e qual é inconclusivo.",
+  "dominio": "Inteligência Metalúrgica (exemplo de formato, sem resultado inventado)",
+  "dono_proximo_passo": "Inteligência Metalúrgica",
+  "evidencia_disponivel": "Corpus de fontes do domínio com proveniência; literatura e dados públicos nomeados caso a caso.",
+  "explicacao_rival": "O efeito observado vem de condição de operação ou de medição, não do mecanismo afirmado.",
+  "limite": "Sem execução, nada aqui sustenta decisão de investimento.",
+  "o_que_dado_publico_decide": "Consistência da afirmação com literatura, normas e dados públicos; onde a proveniência quebra.",
+  "o_que_exige_coleta_ou_infraestrutura": "Ensaio em planta ou laboratório parceiro, com custo e critério definidos antes.",
+  "pergunta_menor": "Qual parte da afirmação pode ser conferida com fontes e dados já públicos?",
+  "proximo_passo": "Escolher a primeira afirmação real do corpus e rodar o ciclo completo.",
+  "resultado": "Ainda não executado. Este arquivo demonstra o formato compartilhado, não um resultado.",
+  "titulo": "Exemplo: uma afirmação de processo entra no mesmo contrato",
+  "_proveniencia_sha256": "38b3ec926bc44ea473cf8bdb7436d0127e6f2bc8b9509c9c23da241ed6cb93df"
+}
